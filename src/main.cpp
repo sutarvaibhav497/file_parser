@@ -1,7 +1,15 @@
+#include "../include/csv_reader.hpp"
 #include <iostream>
-using namespace std;
+#include <memory>
 
-int main(){
-	cout << "File Parser Project Initialized..\n";
-	return 0;
+int main() {
+    try {
+        std::unique_ptr<Parser> parser = std::make_unique<CsvReader>("/home/vaibhav/cpp_projects/file_parser/data/data.csv");
+        parser->read_file();
+        parser->show_file();
+    } catch (const std::exception& e) {
+        std::cerr << "Error: " << e.what() << '\n';
+        return 1;
+    }
+    return 0;
 }
