@@ -1,0 +1,13 @@
+{
+  "id": 101,
+  "name": "Aarav Kulkarni",
+  "active": true,
+  "balance": 1250.5,
+  "middleName": null,
+  "roles": ["CUSTOMER", "VERIFIED"],
+  "address": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "postalCode": "411001"
+  }
+}
